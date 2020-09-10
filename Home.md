@@ -23,6 +23,7 @@ You will want to save the function above in a variable.
 Now, we have to get a row and column from the sheet. Use the following function stored in a variable.
 
 `local row = smartsheet:GetRow(sheet, 1)` - Replace sheet with the sheet variable from the function above. Replace "1" with the row number.
+
 `local column = smartsheet:GetColumn(sheet, "Column1")`- Replace sheet with the sheet variable from the function above. Replace "Column1" with the column name.
 
 Now that we have a row and a column, we can update a cell.
