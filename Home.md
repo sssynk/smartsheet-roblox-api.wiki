@@ -24,7 +24,7 @@ To get started, read the README or go to this link: https://github.com/TheJSTeam
 
 `local row = smartsheet:InitializeRow(sheet)` - Replace sheet with the sheet variable from the function above.
 
-`local column = smartsheet:GetColumn(sheet, "Column1")`- Replace sheet with the sheet variable from the function above. Replace "Column1" with the column name.
+`local column = smartsheet:GetColumn(sheet, "Primary Column")`- Replace sheet with the sheet variable from the function above. Replace "Primary Column" with the column name.
 
 **Now that we have a row and a column, we can update a cell.**
 
