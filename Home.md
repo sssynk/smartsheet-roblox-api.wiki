@@ -20,9 +20,9 @@ To get started, read the README or go to this link: https://github.com/TheJSTeam
 
 `local sheet = smartsheet:GetSheetFromId("xxxxxxxxxxxxxxxx", false)`
 
-**Now, we have to get a row and column from the sheet. Use the following function stored in a variable.**
+**Now, we have to get a row and column from the sheet. We will use the following function stored in a variable to initialize a row.**
 
-`local row = smartsheet:GetRow(sheet, 1)` - Replace sheet with the sheet variable from the function above. Replace "1" with the row number.
+`local row = smartsheet:InitializeRow(sheet)` - Replace sheet with the sheet variable from the function above.
 
 `local column = smartsheet:GetColumn(sheet, "Column1")`- Replace sheet with the sheet variable from the function above. Replace "Column1" with the column name.
 
