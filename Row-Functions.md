@@ -32,3 +32,9 @@ Returns the LastEdited time of a row object.
 
 Returns the Created time of a row object.
 
+***
+
+(coming soon) **UpdateCellsInRow(_sheet_ Sheet, _row_ Row, _dictionary_ Data)**
+
+Takes a dictionary of ["ColumnId"] = "CellData"
+
